@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURA | Mobilier & Objets Acoustiques Minimalistes</title>
+  <meta name="description" content="Découvrez AURA - Objets de vie et enceintes céramiques au design minimaliste scandinave et japonais. Livraison offerte dès 80€.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>">
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    ✨ LIVRAISON EXPRESS OFFERTE DÈS 80€ D'ACHAT | CODE DE BIENVENUE : <span>AURA10</span> (-10%)
+  </div>
+
+  <!-- Header -->
+  <header id="main-header">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        AURA
+        <span>STUDIO PARIS</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#hero" class="nav-link active">Accueil</a>
+        <a href="#featured" class="nav-link">Nouveautés</a>
+        <a href="#bestsellers" class="nav-link">Collection</a>
+        <a href="#story" class="nav-link">Artisanat</a>
+        <a href="#reviews" class="nav-link">Avis (4.9/5)</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" aria-label="Recherche" id="search-btn">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="M21 21l-4.35-4.35"></path>
+          </svg>
+        </button>
+
+        <button class="icon-btn" aria-label="Panier" id="open-cart-btn">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-count" id="cart-counter">1</span>
+        </button>
+
+        <button class="icon-btn mobile-toggle" aria-label="Menu Mobile" id="mobile-menu-btn">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="section-tag">Édition Limitée 2026</div>
+        <h1>L'art de la forme et du <em>silence.</em></h1>
+        <p class="hero-description">
+          Des créations d'exception façonnées à la main. Alliez l'acoustique haute-fidélité et la noblesse de la céramique minérale dans votre espace de vie.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#featured" class="btn btn-primary">
+            Explorer la Collection
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M5 12h14M12 5l7 7-7 7"></path>
+            </svg>
+          </a>
+          <a href="#story" class="btn btn-secondary">Découvrir le Studio</a>
+        </div>
+
+        <div class="hero-trust">
+          <div class="trust-item">
+            <strong>4.9/5</strong>
+            <span>Avis vérifiés<br>Trustpilot</span>
+          </div>
+          <div class="trust-item">
+            <strong>+12k</strong>
+            <span>Foyers équipés<br>en Europe</span>
+          </div>
+          <div class="trust-item">
+            <strong>100%</strong>
+            <span>Matériaux<br>Éco-conçus</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <div class="hero-image-wrapper">
+          <img src="assets/hero_product.png" alt="Enceinte Céramique AURA Horizon" id="hero-main-img">
+        </div>
+        <div class="floating-card">
+          <div class="floating-card-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+            </svg>
+          </div>
+          <div>
+            <h4>AURA Horizon</h4>
+            <p>Enceinte Céramique & Laiton — 349€</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Value Props Bar -->
+  <section class="value-props">
+    <div class="container value-props-grid">
+      <div class="prop-card">
+        <div class="prop-icon">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <rect x="1" y="3" width="15" height="13"></rect>
+            <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+            <circle cx="5.5" cy="18.5" r="2.5"></circle>
+            <circle cx="18.5" cy="18.5" r="2.5"></circle>
+          </svg>
+        </div>
+        <div class="prop-text">
+          <h4>Livraison Offerte</h4>
+          <p>Dès 80€ d'achat en France & Europe</p>
+        </div>
+      </div>
+
+      <div class="prop-card">
+        <div class="prop-icon">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"></path>
+          </svg>
+        </div>
+        <div class="prop-text">
+          <h4>Essai 30 Jours</h4>
+          <p>Retours simples et gratuits sous 30 jours</p>
+        </div>
+      </div>
+
+      <div class="prop-card">
+        <div class="prop-icon">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          </svg>
+        </div>
+        <div class="prop-text">
+          <h4>Garantie 3 Ans</h4>
+          <p>Réparation & assistance dédiée incluses</p>
+        </div>
+      </div>
+
+      <div class="prop-card">
+        <div class="prop-icon">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+          </svg>
+        </div>
+        <div class="prop-text">
+          <h4>Artisanat Durable</h4>
+          <p>Grès minéral & finitions faites main</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Product Customizer Section -->
+  <section class="featured-section" id="featured">
+    <div class="container featured-grid">
+      <div class="product-gallery">
+        <div class="main-image-card">
+          <img src="assets/hero_product.png" alt="AURA Horizon Customizer" id="customizer-img">
+        </div>
+      </div>
+
+      <div class="product-details">
+        <span class="badge">Produit Phare ✨</span>
+        <h2>Enceinte Céramique AURA Horizon</h2>
+        
+        <div class="rating-row">
+          <div class="stars">★★★★★</div>
+          <span class="rating-text">4.96/5 (142 avis clients)</span>
+        </div>
+
+        <div class="product-price">
+          <span id="custom-price">349€</span>
+          <span class="old-price">399€</span>
+        </div>
+
+        <p class="product-description">
+          Conçue en grès blanc cuit au four à 1250°C, l'enceinte AURA Horizon offre une résonance naturelle d'une clarté incomparable. Équipée du Bluetooth 5.3 et d'une autonomie de 24h.
+        </p>
+
+        <!-- Options Swatches -->
+        <div class="option-group">
+          <div class="option-label">
+            Finition Minérale : <span id="color-name">Céramique Blanc Silex</span>
+          </div>
+          <div class="color-swatches">
+            <button class="swatch-btn active" data-color="Céramique Blanc Silex" data-img="assets/hero_product.png" aria-label="Blanc Silex">
+              <span class="swatch-cream"></span>
+            </button>
+            <button class="swatch-btn" data-color="Terre Cuite d'Oran" data-img="assets/product_lamp.png" aria-label="Terre Cuite">
+              <span class="swatch-terracotta"></span>
+            </button>
+            <button class="swatch-btn" data-color="Basalte Sombre" data-img="assets/product_diffuser.png" aria-label="Basalte">
+              <span class="swatch-basalt"></span>
+            </button>
+          </div>
+        </div>
+
+        <div class="quantity-add-row">
+          <div class="quantity-selector">
+            <button class="qty-btn" id="qty-minus">-</button>
+            <input type="text" class="qty-input" value="1" id="qty-val" readonly>
+            <button class="qty-btn" id="qty-plus">+</button>
+          </div>
+
+          <button class="btn btn-primary add-to-cart-btn" id="add-featured-btn">
+            Ajouter au Panier — 349€
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bestsellers Section -->
+  <section class="bestsellers" id="bestsellers">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-tag">Sélection Exclusive</div>
+          <h2 class="section-title">Les Essentiels AURA</h2>
+        </div>
+        <a href="#featured" class="btn btn-text">Voir toute la boutique →</a>
+      </div>
+
+      <div class="products-grid">
+        <!-- Product 1 -->
+        <div class="product-card">
+          <div class="card-image">
+            <span class="card-tag">Best-seller</span>
+            <img src="assets/hero_product.png" alt="Enceinte AURA Horizon">
+            <button class="quick-add-btn" data-name="AURA Horizon Céramique" data-price="349" data-img="assets/hero_product.png">
+              + Ajouter Rapide (349€)
+            </button>
+          </div>
+          <div class="card-content">
+            <div class="card-category">Acoustique</div>
+            <h3 class="card-title">Enceinte AURA Horizon</h3>
+            <div class="card-price">349€</div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card">
+          <div class="card-image">
+            <span class="card-tag">Nouveauté</span>
+            <img src="assets/product_lamp.png" alt="Lampe Tactile AURA Lumina">
+            <button class="quick-add-btn" data-name="Lampe Tactile Lumina" data-price="189" data-img="assets/product_lamp.png">
+              + Ajouter Rapide (189€)
+            </button>
+          </div>
+          <div class="card-content">
+            <div class="card-category">Éclairage Dimmable</div>
+            <h3 class="card-title">Lampe Sculpturale Lumina</h3>
+            <div class="card-price">189€</div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card">
+          <div class="card-image">
+            <span class="card-tag">Coup de Cœur</span>
+            <img src="assets/product_diffuser.png" alt="Diffuseur Minéral Stone">
+            <button class="quick-add-btn" data-name="Diffuseur Minéral Stone" data-price="129" data-img="assets/product_diffuser.png">
+              + Ajouter Rapide (129€)
+            </button>
+          </div>
+          <div class="card-content">
+            <div class="card-category">Senteurs d'Intérieur</div>
+            <h3 class="card-title">Diffuseur Ultrasonique Stone</h3>
+            <div class="card-price">129€</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand Story Section -->
+  <section class="story-section" id="story">
+    <div class="container story-grid">
+      <div class="story-image">
+        <img src="assets/lifestyle_room.png" alt="Studio AURA Philosophie Japandi">
+      </div>
+
+      <div class="story-content">
+        <div class="section-tag">Notre Philosophie</div>
+        <h2 class="section-title">Harmonie, Épure & Durabilité</h2>
+        
+        <blockquote style="border-left: 2px solid var(--accent-clay); padding-left: 1.5rem; margin-bottom: 2rem; font-family: var(--font-serif); font-size: 1.5rem; font-style: italic;">
+          « Nous croyons en des objets calmes qui n'encombrent ni l'espace ni l'esprit. Chaque pièce AURA est créée pour traverser le temps avec grâce. »
+        </blockquote>
+
+        <p style="color: var(--text-muted); margin-bottom: 2rem;">
+          Imaginés entre Paris et Kyoto, nos objets combinent les meilleures technologies sonores et lumineuses avec des textures minérales naturelles. Sans plastique superflu, sans câbles apparents.
+        </p>
+
+        <div class="story-features">
+          <div class="story-feature-item">
+            <h4>🌿 Matériaux Nobles</h4>
+            <p>Argile naturelle, laiton brossé et bois certifié FSC.</p>
+          </div>
+          <div class="story-feature-item">
+            <h4>🔋 Technologie Éco-conçue</h4>
+            <p>Batteries remplaçables et réparabilité garantie 10 ans.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews Section -->
+  <section class="reviews-section" id="reviews">
+    <div class="container">
+      <div style="text-align: center; max-width: 600px; margin: 0 auto;">
+        <div class="section-tag" style="justify-content: center;">Preuve Sociale</div>
+        <h2 class="section-title">La parole à nos clients</h2>
+        <p class="section-subtitle" style="margin: 0 auto;">Plus de 12 000 passionnés de design et de son nous font confiance au quotidien.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <!-- Review 1 -->
+        <div class="review-card">
+          <div class="stars" style="margin-bottom: 1rem; color: var(--accent-gold);">★★★★★</div>
+          <p class="review-text">
+            « L'enceinte AURA Horizon est tout simplement sublime. Le son est d'une pureté incroyable et elle apporte une touche de sérénité absolue dans mon salon. »
+          </p>
+          <div class="author-row">
+            <div class="author-avatar">SL</div>
+            <div class="author-info">
+              <h5>Sophie L.</h5>
+              <span>✓ Achat vérifié — Paris</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="review-card">
+          <div class="stars" style="margin-bottom: 1rem; color: var(--accent-gold);">★★★★★</div>
+          <p class="review-text">
+            « Qualité de finition digne des plus grands studios de design japonais. Livraison reçue en 48h dans un emballage éco-responsable sans plastique. »
+          </p>
+          <div class="author-row">
+            <div class="author-avatar">MD</div>
+            <div class="author-info">
+              <h5>Marc D.</h5>
+              <span>✓ Achat vérifié — Lyon</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="review-card">
+          <div class="stars" style="margin-bottom: 1rem; color: var(--accent-gold);">★★★★★</div>
+          <p class="review-text">
+            « La lampe Lumina crée une ambiance tellement chaleureuse le soir ! Le variateur tactile fonctionne parfaitement. Je recommande les yeux fermés. »
+          </p>
+          <div class="author-row">
+            <div class="author-avatar">CB</div>
+            <div class="author-info">
+              <h5>Camille B.</h5>
+              <span>✓ Achat vérifié — Bruxelles</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section class="newsletter-section">
+    <div class="container newsletter-box">
+      <div class="section-tag" style="color: var(--accent-gold); justify-content: center;">Club Privé</div>
+      <h2>Rejoignez le cercle AURA</h2>
+      <p>Recevez en avant-première nos éditions limitées et bénéficiez de <strong>-15% sur votre première commande</strong>.</p>
+      
+      <form class="newsletter-form" id="newsletter-form">
+        <input type="email" class="newsletter-input" placeholder="Votre adresse email..." required>
+        <button type="submit" class="btn btn-primary">Rejoindre</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Slide-over Cart Drawer -->
+  <div class="cart-drawer-overlay" id="cart-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h3>Votre Panier</h3>
+      <button class="close-drawer-btn" id="close-cart-btn">&times;</button>
+    </div>
+
+    <div class="free-shipping-bar">
+      <span id="shipping-msg">🎉 Vous bénéficiez de la <strong>livraison gratuite</strong> !</span>
+      <div class="progress-track">
+        <div class="progress-fill" id="shipping-progress" style="width: 100%;"></div>
+      </div>
+    </div>
+
+    <div class="cart-body" id="cart-items-container">
+      <!-- Item dynamically added by JS -->
+      <div class="cart-item">
+        <img src="assets/hero_product.png" alt="AURA Horizon" class="cart-item-img">
+        <div class="cart-item-details">
+          <h5>Enceinte AURA Horizon</h5>
+          <div class="cart-item-variant">Finition Blanc Silex</div>
+          <div class="cart-item-price">349€</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Sous-total</span>
+        <span id="cart-subtotal">349€</span>
+      </div>
+      <button class="btn btn-primary checkout-btn" id="checkout-btn">
+        Commander Maintenir →
+      </button>
+    </div>
+  </aside>
+
+  <!-- Notification Toast -->
+  <div class="toast-notification" id="toast">
+    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+      <polyline points="22 4 12 14.01 9 11.01"></polyline>
+    </svg>
+    <span id="toast-message">Article ajouté au panier !</span>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">AURA <span>STUDIO PARIS</span></a>
+          <p>Créateur d'objets acoustiques et luminaire d'ambiance minimalistes pour espaces de vie équilibrés.</p>
+        </div>
+
+        <div class="footer-column">
+          <h5>Boutique</h5>
+          <ul>
+            <li><a href="#featured">Enceintes Céramiques</a></li>
+            <li><a href="#bestsellers">Lampes Tactiles</a></li>
+            <li><a href="#bestsellers">Diffuseurs Minéraux</a></li>
+            <li><a href="#hero">Accessoires</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h5>Maison AURA</h5>
+          <ul>
+            <li><a href="#story">Notre Histoire</a></li>
+            <li><a href="#story">Engagements Éco</a></li>
+            <li><a href="#reviews">Avis Clients</a></li>
+            <li><a href="#">Presse & Distributeurs</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h5>Assistance</h5>
+          <ul>
+            <li><a href="#">FAQ & Guide d'entretien</a></li>
+            <li><a href="#">Suivi de commande</a></li>
+            <li><a href="#">Retours & Garantie 3 ans</a></li>
+            <li><a href="#">Contactez le Studio</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 AURA Studio Inc. Tous droits réservés. Design clair & minimaliste.</p>
+        <p>Fabriqué avec passion — Paris & Kyoto</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
